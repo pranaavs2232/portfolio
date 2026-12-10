@@ -9,4 +9,6 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/Screenshot 2026-12-09 193821.png
 imagealt: ANSYS Design
 ---
-For my MAE 3270 class, I conducted an analysis on a torque wrench. I selected a material and edited the design to minimize cost and weight while maintaining safety factors against yield, fracture, and fatigue and a minimum deflection constraint. You can find my report here: https://docs.google.com/document/d/1Cczjb4clwrEoadrCjUk3Zk0ojpQKrhRcPfbhmwblspM/edit?usp=sharing
+For my MAE 3270 class, I conducted an analysis on a torque wrench. I selected a material and edited the design to minimize cost and weight while maintaining safety factors against yield, fracture, and fatigue and a minimum deflection constraint. 
+
+You can find my report here: https://docs.google.com/document/d/1Cczjb4clwrEoadrCjUk3Zk0ojpQKrhRcPfbhmwblspM/edit?usp=sharing
