@@ -3,6 +3,8 @@ layout: project
 title: System Dynamics Heart Analysis
 description: MAE 3260 Final Project
 featured: false   # change to true to always show this project on your home page
+image: /assets/images/Heart.jpg
+imagealt: A heart
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
